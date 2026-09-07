@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JABA</title>
+<meta name="description" content="JABA is a private, offline budgeting app for iPhone and iPad. All your financial data stays on your device.">
+<link rel="stylesheet" href="/jaba/assets/style.css">
+</head>
+<body>
+<header>
+<h1>JABA</h1>
+<p class="meta">Budgeting for iPhone and iPad. Private, offline, and simple.</p>
+</header>
+<main>
+
+<p>JABA keeps your accounts, transactions, budgets, subscriptions and savings goals on your device. No account needed, no cloud required, no data collected.</p>
+<ul>
+ <li>Accounts in multiple currencies, with a total balance per currency</li>
+  <li>Budgets with weekly, monthly, quarterly or yearly periods</li>
+  <li>Subscription reminders and automatic booking of recurring payments</li>
+  <li>Savings goals with progress and required monthly contribution</li>
+  <li>Insights charts by category and net-worth over time</li>
+  <li>CSV and JSON export, optional backups to iCloud Drive</li>
+  <li>Home-screen widget with your total balance</li>
+</ul>
+<p>Available on the App Store.</p>
+
+<h2>Legal</h2>
+<ul>
+ <li><a href="/jaba/privacy">Privacy Policy (English)</a></li>
+ <li><a href="/jaba/privacy-de">Datenschutzerkl&auml;rung (Deutsch)</a></li>
+</ul>
+
+</main>
+<footer>
+<p>&copy; 2026 Arian Iseni &middot; <a href="mailto:jabafeedback@gmail.com">jabafeedback@gmail.com</a></p>
+</footer>
+</body>
+</html>

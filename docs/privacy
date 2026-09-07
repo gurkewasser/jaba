@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JABA Privacy Policy</title>
+<link rel="stylesheet" href="/jaba/assets/style.css">
+</head>
+<body>
+<header>
+<h1>JABA Privacy Policy</h1>
+<p class="meta">JABA for iPhone and iPad &middot; Version 1.1 &middot; Last updated: 7 September 2026</p>
+<nav class="lang"><a href="/jaba/privacy">English</a> &middot; <a href="/jaba/privacy-de">Deutsch</a></nav>
+</header>
+<main>
+
+<h2>Summary</h2>
+<p>JABA collects no data. The developer, Arian Iseni, has no server that receives your data. Every account, transaction, budget, subscription and savings goal you create is stored on your device, in a local database that only JABA can read. Features that would send anything off the device exist only if you switch them on yourself, and each one is described below.</p>
+
+<h2>Who is responsible</h2>
+<p>JABA is developed and published by Arian Iseni. Questions about this policy or about your data: <a href="mailto:jabafeedback@gmail.com">jabafeedback@gmail.com</a>.</p>
+
+<h2>What JABA stores on your device</h2>
+<p>All financial data lives in a local database on your iPhone or iPad. JABA uses no analytics service, no advertising network and no tracking technology. The app's privacy manifest accordingly declares zero collected data types. JABA reads your entries in two places: to show them on screen, and to compute your total balance. The Balance Audit Log screen lets you verify that the total is built from your transactions and nothing else.</p>
+<p>The widget extension receives your total balance and its currency code through a shared container on your device, so the "Total Balance" widget can display them. This container is not sent anywhere.</p>
+<p>Your settings, such as the hidden-balance toggle or your chosen categories, are stored on the device as app preferences.</p>
+
+<h2>Features you can switch on yourself</h2>
+
+<h3>Online exchange rates</h3>
+<p>Off by default. If you enable "Online Exchange Rates", JABA requests current exchange rates from api.frankfurter.app, a free service that republishes reference rates from the European Central Bank. The request is sent at most four times per day and contains only the three-letter code of your base currency (for example "CHF"). No account data, no transaction data and no identifier of any kind is sent, and the response is cached on your device.</p>
+
+<h3>Backups to the Files app or iCloud Drive</h3>
+<p>Off by default. "Automatic Backup" can write a JSON file containing your full financial data to your device's Documents folder (visible in the Files app) or to your private iCloud Drive. The iCloud copy sits in your own iCloud storage. The developer cannot see, reach or restore it. The app can also export a plain CSV of your transactions. If you move or send such a file yourself, it is outside JABA's control.</p>
+
+<h3>Shared accounts</h3>
+<p>A ledger can be shared in two ways. Nearby sharing connects your device directly to your partner's device over the local network; the data goes device to device, no server is involved. iCloud sharing stores the shared ledger in your iCloud account and your partner's, using Apple's CloudKit share mechanism. In both cases the shared entries carry an author name you enter yourself. Only entries you explicitly mark as shared leave the device; everything else stays local.</p>
+
+<h3>Notifications, Face ID and background refresh</h3>
+<p>Subscription reminders run through Apple's notification system and fire on your device only. App Lock unlocks JABA with Face ID through Apple's LocalAuthentication framework; your face data never reaches the app, it is handled entirely by iOS. A background refresh task books due subscriptions and recurring income while the app is closed; it reads and writes only your local database.</p>
+
+<h2>Purchases</h2>
+<p>JABA Pro is an auto-renewable subscription processed entirely by Apple through the App Store. JABA never sees your name, your payment method or any transaction detail; it only asks the App Store whether the subscription is active. The terms that apply are <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's standard End User License Agreement</a>.</p>
+
+<h2>Deleting your data</h2>
+<p>Because everything is stored on your device, deleting JABA deletes every account, transaction, budget, subscription and savings goal, along with your settings. Nothing survives on the developer's side, because nothing was ever sent there. Shared entries you have contributed to a shared ledger are removed with the ledger. Files you exported to the Files app or iCloud Drive are not deleted by uninstalling; remove them yourself if you want them gone.</p>
+
+<h2>Children</h2>
+<p>JABA is not directed at children under 13 and collects nothing from anyone.</p>
+
+<h2>Changes to this policy</h2>
+<p>If a future JABA version changes what leaves your device, this page will be updated before that version ships, and the "last updated" date at the top will change with it.</p>
+
+</main>
+<footer>
+<p>&copy; 2026 Arian Iseni &middot; <a href="mailto:jabafeedback@gmail.com">jabafeedback@gmail.com</a></p>
+</footer>
+</body>
+</html>

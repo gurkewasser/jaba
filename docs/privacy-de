@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JABA Datenschutzerkl&auml;rung</title>
+<link rel="stylesheet" href="/jaba/assets/style.css">
+</head>
+<body>
+<header>
+<h1>JABA Datenschutzerkl&auml;rung</h1>
+<p class="meta">JABA f&uuml;r iPhone und iPad &middot; Version 1.1 &middot; Zuletzt aktualisiert: 7. September 2026</p>
+<nav class="lang"><a href="/jaba/privacy">English</a> &middot; <a href="/jaba/privacy-de">Deutsch</a></nav>
+</header>
+<main>
+
+<h2>Zusammenfassung</h2>
+<p>JABA sammelt keine Daten. Der Entwickler Arian Iseni betreibt keinen Server, der deine Daten empfangen k&ouml;nnte. Jedes Konto, jeder Transactionseintrag, jedes Budget, jedes Abo und jedes Sparziel wird auf deinem Ger&auml;t gespeichert, in einer lokalen Datenbank, die nur JABA lesen kann. Funktionen, die &uuml;berhaupt etwas vom Ger&auml;t senden k&ouml;nnten, existieren nur, wenn du sie selbst einschaltest. Jede einzelne wird unten beschrieben.</p>
+
+<h2>Verantwortlicher</h2>
+<p>JABA wird von Arian Iseni entwickelt und ver&ouml;ffentlicht. Fragen zu dieser Erkl&auml;rung oder zu deinen Daten: <a href="mailto:jabafeedback@gmail.com">jabafeedback@gmail.com</a>.</p>
+
+<h2>Was JABA auf deinem Ger&auml;t speichert</h2>
+<p>S&auml;mtliche Finanzdaten liegen in einer lokalen Datenbank auf deinem iPhone oder iPad. JABA nutzt keinen Analyse-Dienst, kein Werbenetzwerk und keine Tracking-Technologie. Das Privacy-Manifest der App deklariert entsprechend null gesammelte Datentypen. JABA liest deine Eintr&auml;ge an zwei Stellen: um sie auf dem Bildschirm anzuzeigen und um deinen Kontostand zu berechnen. Der Bildschirm "Balance Audit Log" l&auml;sst dich pr&uuml;fen, dass die Summe aus deinen Transaktionen besteht und aus nichts anderem.</p>
+<p>Das Widget erh&auml;lt deinen Kontostand samt W&auml;hrungscode &uuml;ber einen gemeinsamen Speicherbereich auf deinem Ger&auml;t, damit das "Total Balance"-Widget beides anzeigen kann. Dieser Bereich wird nicht versendet.</p>
+<p>Deine Einstellungen, etwa der Balances-ausblenden-Schalter oder deine Kategorien, liegen als App-Einstellungen auf dem Ger&auml;t.</p>
+
+<h2>Funktionen, die du selbst einschalten kannst</h2>
+
+<h3>Online-Wechselkurse</h3>
+<p>Standardm&auml;&szlig;ig aus. Wenn du "Online Exchange Rates" aktivierst, ruft JABA aktuelle Wechselkurse von api.frankfurter.app ab, einem kostenlosen Dienst, der Referenzkurse der Europ&auml;ischen Zentralbank weiterver&ouml;ffentlicht. Die Anfrage h&ouml;chstens viermal pro Tag gestellt und enth&auml;lt nur den dreibuchstabigen Code deiner Basisw&auml;hrung (zum Beispiel "CHF"). Es werden keine Kontodaten, keine Transaktionsdaten und keinerlei Kennung gesendet; die Antwort wird auf deinem Ger&auml;t zwischengespeichert.</p>
+
+<h3>Backups in die Dateien-App oder iCloud Drive</h3>
+<p>Standardm&auml;&szlig;ig aus. "Automatic Backup" kann eine JSON-Datei mit deinen vollst&auml;ndigen Finanzdaten in den Dokumente-Ordner deines Ger&auml;ts (sichtbar in der Dateien-App) oder in dein privates iCloud Drive schreiben. Die iCloud-Kopie liegt in deinem eigenen iCloud-Speicher. Der Entwickler kann sie weder sehen, erreichen noch wiederherstellen. Die App kann au&szlig;erdem ein einfaches CSV deiner Transaktionen exportieren. Wenn du eine solche Datei selbst weitergibst, liegt sie au&szlig;erhalb von JABAs Kontrolle.</p>
+
+<h3>Geteilte Konten</h3>
+<p>Ein Haushaltsbuch kann auf zwei Wegen geteilt werden. Die Nearby-Freigabe verbindet dein Ger&auml;t direkt &uuml;ber das lokale Netzwerk mit dem Ger&auml;t deines Partners; die Daten gehen von Ger&auml;t zu Ger&auml;t, es ist kein Server beteiligt. Die iCloud-Freigabe speichert das geteilte Haushaltsbuch in deinem iCloud-Konto und dem deines Partners, &uuml;ber Apples CloudKit-Freigabemechanismus. In beiden F&auml;llen tragen die geteilten Eintr&auml;ge einen Autorennamen, den du selbst eingibst. Nur Eintr&auml;ge, die du ausdr&uuml;cklich als geteilt markierst, verlassen das Ger&auml;t; alles andere bleibt lokal.</p>
+
+<h3>Benachrichtigungen, Face ID und Hintergrundaktualisierung</h3>
+<p>Abo-Erinnerungen laufen &uuml;ber Apples Benachrichtigungssystem und erscheinen nur auf deinem Ger&auml;t. Die App-Sperre entsperrt JABA per Face ID &uuml;ber Apples LocalAuthentication-Framework; deine Gesichtsdaten erreichen die App nie, iOS verarbeitet sie vollst&auml;ndig selbst. Ein Hintergrundtask bucht f&auml;llige Abos und wiederkehrende Einnahmen, w&auml;hrend die App geschlossen ist; er liest und schreibt ausschlie&szlig;lich deine lokale Datenbank.</p>
+
+<h2>K&auml;ufe</h2>
+<p>JABA Pro ist ein Auto-Verl&auml;ngerungs-Abo, das vollst&auml;ndig von Apple &uuml;ber den App Store abgewickelt wird. JABA sieht weder deinen Namen noch dein Zahlungsmittel noch irgendein Transaktionsdetail; die App fragt nur den App Store, ob das Abo aktiv ist. Es gelten <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apples Standard-Endnutzer-Lizenzvereinbarung</a>.</p>
+
+<h2>L&ouml;schen deiner Daten</h2>
+<p>Weil alles auf deinem Ger&auml;t gespeichert wird, l&ouml;scht das Entfernen von JABA jedes Konto, jeden Transactionseintrag, jedes Budget, jedes Abo und jedes Sparziel, samt deiner Einstellungen. Auf der Seite des Entwicklers &uuml;berlebt nichts, weil nie etwas dorthin gesendet wurde. Geteilte Eintr&auml;ge, die du in ein Haushaltsbuch beigesteuert hast, verschwinden mit dem Haushaltsbuch. Dateien, die du in die Dateien-App oder iCloud Drive exportiert hast, l&ouml;scht die Deinstallation nicht; entferne sie selbst, wenn du sie loswerden willst.</p>
+
+<h2>Kinder</h2>
+<p>JABA richtet sich nicht an Kinder unter 13 und sammelt von niemandem etwas.</p>
+
+<h2>&Auml;nderungen dieser Erkl&auml;rung</h2>
+<p>Wenn eine k&uuml;nftige JABA-Version &auml;ndert, was dein Ger&auml;t verl&auml;sst, wird diese Seite aktualisiert, bevor diese Version erscheint, und das Datum "zuletzt aktualisiert" oben &auml;ndert sich mit.</p>
+
+</main>
+<footer>
+<p>&copy; 2026 Arian Iseni &middot; <a href="mailto:jabafeedback@gmail.com">jabafeedback@gmail.com</a></p>
+</footer>
+</body>
+</html>
